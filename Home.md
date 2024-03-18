@@ -1,20 +1,4 @@
-![](https://raw.githubusercontent.com/A-M-Softwares/zozo/main/Documentation/Documentation_1/media/B_1.png)
 
----
-
-![](https://raw.githubusercontent.com/A-M-Softwares/zozo/main/Documentation/Documentation_1/media/B_2.png)
-![](https://raw.githubusercontent.com/A-M-Softwares/zozo/main/Documentation/Documentation_1/media/B_3.png)
-![](https://raw.githubusercontent.com/A-M-Softwares/zozo/main/Documentation/Documentation_1/media/B_4.png)
-
----
-
-![](https://raw.githubusercontent.com/A-M-Softwares/zozo/main/Documentation/Documentation_1/media/A_3.gif)
-
----
-
----
-
----
 ![](https://raw.githubusercontent.com/A-M-Softwares/zozo/main/Documentation/Documentation_1/media/A_14.png)
 
 ---
